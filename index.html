@@ -73,7 +73,7 @@
   </div>
   <div class="steps">
     <div class="step"><b>Entrevista</b>Entendemos o golpe e recebemos comprovantes, prints e conversas.</div>
-    <div class="step"><b>Preservação</b>Organizamos e registramos as provas digitais com integridade.</div>
+    <div class="step"><b>Preservação</b>Registramos quem entregou cada prova e calculamos o hash SHA-256, um código que mostra se o arquivo mudou depois do registro.</div>
     <div class="step"><b>Investigação</b>Pesquisamos o recebedor e a estrutura do golpe em fontes abertas.</div>
     <div class="step"><b>Relatório</b>Entregamos o dossiê técnico para o advogado usar no processo.</div>
   </div>
@@ -98,6 +98,21 @@
   </figure>
 </div></section>
 
+<section class="band" id="limites"><div class="wrap limites">
+  <div>
+    <h2>O que a ILQ não faz</h2>
+    <p>Trabalhamos só com provas entregues pelo cliente e com fontes abertas, respeitando a LGPD e a Lei 12.737/2012 (Lei Carolina Dieckmann), que tornou crime invadir dispositivos.</p>
+    <p class="muted">Pedidos desse tipo são recusados, mesmo quando partem da vítima do golpe.</p>
+  </div>
+  <ul class="creds">
+    <li>Invadir contas, celulares ou redes sociais, nem quebrar senhas</li>
+    <li>Monitorar conversas ou localizar pessoas em segredo</li>
+    <li>Comprar ou consultar bases de dados vazadas</li>
+    <li>Obter dados bancários sem ordem judicial</li>
+    <li>Prometer recuperação do dinheiro ou resultado no processo</li>
+  </ul>
+</div></section>
+
 <section class="band about" id="sobre"><div class="wrap">
   <div>
     <h2>Sobre a ILQ</h2>
@@ -116,6 +131,17 @@
   </ul>
 </div></section>
 
+<section class="band legal" id="duvidas"><div class="wrap duvidas">
+  <h2>Dúvidas frequentes</h2>
+  <div>
+    <details><summary>O dossiê é um laudo pericial?</summary><p>Não. É um relatório técnico contratado pela vítima ou pelo advogado, que organiza as provas e o que as fontes abertas mostram. A perícia oficial é feita por perito nomeado pelo juiz ou por órgão do Estado. Se o caso exigir extração de dados de um aparelho, avisamos que é preciso um perito.</p></details>
+    <details><summary>Vocês recuperam o dinheiro perdido?</summary><p>Não prometemos isso. A devolução depende do banco, pelo MED, ou de decisão da Justiça. O dossiê ajuda o advogado a fundamentar os pedidos.</p></details>
+    <details><summary>Dá para descobrir quem recebeu o PIX?</summary><p>O comprovante e as fontes abertas mostram uma parte, como nome, CNPJ e empresas ligadas. Extrato e cadastro completo da conta dependem de ordem judicial. E quem recebeu pode não ser quem aplicou o golpe.</p></details>
+    <details><summary>Quais provas devo guardar?</summary><p>Comprovante do pagamento, conversas completas, e-mails originais, números, links e perfis usados no golpe, protocolo do banco e boletim de ocorrência. Não apague as conversas nem troque de aparelho antes de salvar tudo.</p></details>
+    <details><summary>Quanto custa e quanto tempo leva?</summary><p>Depende do número de provas e de recebedores, no dossiê, e do tamanho da equipe, no Programa Antigolpe. Antes de contratar, você recebe uma proposta por escrito com escopo, valor e prazo.</p></details>
+  </div>
+</div></section>
+
 <section class="band" id="contato"><div class="wrap">
   <div class="formcard">
     <h2>Fale conosco</h2>
@@ -126,10 +152,10 @@
       <label>WhatsApp ou telefone<input id="tel" type="tel" required autocomplete="tel" inputmode="tel"></label>
       <label>E-mail<input id="email" type="email" autocomplete="email"></label>
       <label>Você é<select id="perfil"><option>Empresa</option><option>Advogado(a)</option><option>Pessoa física</option></select></label>
-      <label>Interesse<select id="svc"><option>Programa Antigolpe (empresa)</option><option>Dossiê Pós-Golpe</option><option>Palestra ou treinamento avulso</option><option>Outro</option></select></label>
+      <label>Interesse<select id="svc"><option>Programa Antigolpe (empresa)</option><option>Dossiê Pós-Golpe</option><option>Outro</option></select></label>
       <label class="full">Conte em poucas linhas o que aconteceu ou o que precisa<textarea id="det"></textarea></label>
       <input id="site" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-      <p class="full aviso">Usamos seus dados só para responder a este contato. Não envie senhas nem dados de cartão. <a href="privacidade.html">Aviso de privacidade</a></p>
+      <p class="full aviso">Usamos seus dados só para responder a este contato. Não envie senhas nem dados de cartão. Pedidos de invasão de contas ou aparelhos são recusados. <a href="privacidade.html">Aviso de privacidade</a></p>
       <div class="send"><button class="btn" id="go" type="submit">Enviar</button><span id="msg" role="status"></span></div>
     </form>
   </div>
