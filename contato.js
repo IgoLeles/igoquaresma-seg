@@ -11,10 +11,16 @@ f.addEventListener('submit',async e=>{
   const d=new URLSearchParams();
   ['nome','empresa','tel','email','perfil','svc','det','site'].forEach(k=>d.append(k,$(k).value.trim().slice(0,2000)));
   go.disabled=true;say('Enviando...');
+  // Só confirma quando o script responde "ok" (texto puro). Sem resposta legível, avisa em vez de prometer.
   try{
-    await fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:d});
-    f.reset();say('Recebido! Entraremos em contato em até 1 dia útil.');
-  }catch(err){say('Não foi possível enviar agora. Tente de novo em instantes.',1)}
+    const r=await fetch(ENDPOINT,{method:'POST',body:d});
+    const t=await r.text();
+    if(!r.ok||t.trim()!=='ok')say('Não foi possível enviar agora. Tente de novo em instantes ou chame no Instagram @igoquaresma.seg.',1);
+    else{f.reset();say('Recebido! Entraremos em contato em até 1 dia útil.')}
+  }catch(err){
+    if(!navigator.onLine)say('Você está sem conexão. Seu texto continua aqui: tente de novo quando voltar.',1);
+    else say('Enviamos seu contato, mas não conseguimos confirmar o recebimento. Se não respondermos em 1 dia útil, chame no Instagram @igoquaresma.seg.',1);
+  }
   go.disabled=false;
 });
 }
