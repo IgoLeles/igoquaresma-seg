@@ -20,6 +20,7 @@ nav .wrap{display:flex;align-items:center;gap:24px}
 nav b{font-size:18px;margin-right:auto;white-space:nowrap}
 nav b span{color:var(--gold)}
 nav a{text-decoration:none;font-size:15px}
+nav b a{font-size:inherit}
 nav .links{display:flex;gap:24px}
 nav .links a{color:var(--soft)}
 nav .links a:hover{color:var(--ink)}
