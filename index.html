@@ -14,24 +14,24 @@
 <meta property="og:url" content="https://ilq.com.br/">
 <meta property="og:image" content="https://ilq.com.br/selo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<nav><div class="wrap"><b>ILQ <span>Tecnologia</span></b><span class="links" style="display:flex;gap:20px;flex-wrap:wrap"><a href="#servicos">Serviços</a><a href="#dossie">Dossiê</a><a href="#sobre">Sobre</a></span><a class="btn" href="#contato" style="min-height:42px;padding:0 18px">Fale conosco</a></div></nav>
+<nav><div class="wrap"><b>ILQ <span>Tecnologia</span></b><span class="links"><a href="#servicos">Serviços</a><a href="#dossie">Dossiê</a><a href="#sobre">Sobre</a></span><a class="btn" href="#contato">Fale conosco</a></div></nav>
 
 <header class="band hero"><div class="wrap">
   <div>
-    <div class="tagline">Technology · Security · Human Insight</div>
-    <h1>Golpe digital se previne no comportamento e se investiga com método</h1>
-    <p class="lead">Treinamento contínuo para sua equipe não cair em golpes, e dossiê técnico para advogados e empresas que já foram vítimas.</p>
+    <div class="tagline">Tecnologia, segurança e comportamento humano</div>
+    <h1>Prevenção de golpes para empresas e dossiê técnico para advogados</h1>
+    <p class="lead">Treinamos sua equipe para reconhecer golpes digitais e documentamos os que já aconteceram, para o advogado usar no processo.</p>
     <div class="cta"><a class="btn" href="#contato">Solicitar contato</a><a class="btn ghost" href="#dossie">Fui vítima de golpe</a></div>
   </div>
-  <img src="selo.png" alt="Logo IQ: cérebro metade circuito azul, metade dourado">
+  <img src="selo.png" width="480" height="331" alt="Selo IQ, de Igo Quaresma: cérebro metade circuito azul, metade dourado">
 </div></header>
 
 <section class="alert"><div class="wrap">
-  <p><b>Caiu num golpe via PIX agora?</b> Antes de qualquer coisa, peça a contestação ao seu banco (Mecanismo Especial de Devolução, o MED). Quanto antes, maior a chance de bloquear o valor. Depois, fale com a ILQ.</p>
+  <p><b>Caiu num golpe via PIX agora?</b> Primeiro, conteste no seu banco pelo Mecanismo Especial de Devolução (MED), o quanto antes. Em seguida, registre um boletim de ocorrência e guarde comprovantes e conversas. Depois, fale com a ILQ.</p>
   <a class="btn" href="#contato">Quero orientação</a>
 </div></section>
 
@@ -54,12 +54,12 @@
     <article class="card" id="dossie-card">
       <div class="for">Para advogados e empresas vítimas</div>
       <h3>Dossiê Pós-Golpe</h3>
-      <p>Relatório técnico que organiza as provas e dá base ao pedido judicial de quebra de sigilo e à recuperação de valores.</p>
+      <p>Relatório técnico que organiza as provas e ajuda o advogado a fundamentar o pedido judicial de quebra de sigilo.</p>
       <ul>
-        <li>Identificação do recebedor a partir de comprovantes e chaves PIX</li>
+        <li>Levantamento dos dados do recebedor que constam em comprovantes e fontes abertas</li>
         <li>Pesquisa em fontes abertas: empresas, processos, perfis, domínios e telefones</li>
         <li>Linha do tempo do golpe e preservação de provas digitais</li>
-        <li>Relatório pronto para anexar à petição</li>
+        <li>Relatório em formato para anexar à petição</li>
       </ul>
       <a class="btn ghost" href="#contato" data-svc="Dossiê Pós-Golpe">Solicitar dossiê</a>
     </article>
@@ -77,6 +77,25 @@
     <div class="step"><b>Investigação</b>Pesquisamos o recebedor e a estrutura do golpe em fontes abertas.</div>
     <div class="step"><b>Relatório</b>Entregamos o dossiê técnico para o advogado usar no processo.</div>
   </div>
+  <figure class="amostra" id="exemplo">
+    <figcaption><h3>Exemplo de dossiê</h3><p class="muted">Caso fictício, criado para mostrar o formato. Empresa, valores e datas não são reais.</p></figcaption>
+    <div class="folha">
+      <div class="folha-topo"><div><b>Dossiê técnico</b><span>Falso fornecedor, pagamento por PIX</span></div><span class="ficticio">Exemplo fictício</span></div>
+      <dl class="dados"><div><dt>Vítima</dt><dd>Comercial Exemplo Ltda.</dd></div><div><dt>Data do golpe</dt><dd>4 de março</dd></div><div><dt>Valor</dt><dd>R$ 18.400,00</dd></div></dl>
+      <h4>Linha do tempo</h4>
+      <ol class="tempo">
+        <li><time>09:12</time><span class="ev">E-01</span><span>Mensagem de um número novo, em nome do fornecedor, pede a troca da chave PIX</span></li>
+        <li><time>09:40</time><span class="ev">E-02</span><span>O financeiro faz o PIX para a nova chave</span></li>
+        <li><time>10:25</time><span class="ev">E-03</span><span>O fornecedor verdadeiro confirma por e-mail que não pediu a troca</span></li>
+        <li><time>10:50</time><span class="ev">E-04</span><span>A empresa contesta o PIX no banco pelo MED</span></li>
+        <li><time>14:30</time><span class="ev">E-05</span><span>A empresa registra o boletim de ocorrência</span></li>
+      </ol>
+      <div class="achados">
+        <div><h4>O que as fontes abertas mostram</h4><ul><li>A chave PIX é um CNPJ aberto 21 dias antes do golpe</li><li>O endereço do CNPJ se repete em outras três empresas recentes</li></ul></div>
+        <div><h4>O que depende de ordem judicial</h4><ul><li>Extrato e movimentação da conta que recebeu o valor</li><li>Cadastro do titular da linha usada na mensagem</li></ul></div>
+      </div>
+    </div>
+  </figure>
 </div></section>
 
 <section class="band about" id="sobre"><div class="wrap">
@@ -110,12 +129,13 @@
       <label>Interesse<select id="svc"><option>Programa Antigolpe (empresa)</option><option>Dossiê Pós-Golpe</option><option>Palestra ou treinamento avulso</option><option>Outro</option></select></label>
       <label class="full">Conte em poucas linhas o que aconteceu ou o que precisa<textarea id="det"></textarea></label>
       <input id="site" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <p class="full aviso">Usamos seus dados só para responder a este contato. Não envie senhas nem dados de cartão. <a href="privacidade.html">Aviso de privacidade</a></p>
       <div class="send"><button class="btn" id="go" type="submit">Enviar</button><span id="msg" role="status"></span></div>
     </form>
   </div>
 </div></section>
 
-<footer class="band" style="padding-block:24px"><div class="wrap"><span>ILQ Tecnologia · Responsável técnico: Igo Quaresma</span><a href="https://instagram.com/igoquaresma.seg" target="_blank" rel="noopener">Instagram @igoquaresma.seg</a><a href="https://igoleles.github.io/portfolio/" target="_blank" rel="noopener">Portfólio técnico</a><span>Rio de Janeiro · atendimento online em todo o Brasil</span></div></footer>
+<footer><div class="wrap"><span>ILQ Tecnologia · Responsável técnico: Igo Quaresma</span><a href="https://instagram.com/igoquaresma.seg" target="_blank" rel="noopener">Instagram @igoquaresma.seg</a><a href="https://igoleles.github.io/portfolio/" target="_blank" rel="noopener">Portfólio técnico</a><a href="privacidade.html">Privacidade</a><span>Rio de Janeiro · atendimento online em todo o Brasil</span></div></footer>
 
 <script src="contato.js"></script>
 </body>
