@@ -11,11 +11,11 @@ f.addEventListener('submit',async e=>{
   const d=new URLSearchParams();
   ['nome','empresa','tel','email','perfil','svc','det','site'].forEach(k=>d.append(k,$(k).value.trim().slice(0,2000)));
   go.disabled=true;say('Enviando...');
-  // Só confirma quando o script responde. Sem resposta legível, avisa em vez de prometer.
+  // Só confirma quando o script responde "ok" (texto puro). Sem resposta legível, avisa em vez de prometer.
   try{
     const r=await fetch(ENDPOINT,{method:'POST',body:d});
     const t=await r.text();
-    if(!r.ok||/"(ok|success)"\s*:\s*false|"(result|status)"\s*:\s*"err/i.test(t))say('Não foi possível enviar agora. Tente de novo em instantes ou chame no Instagram @igoquaresma.seg.',1);
+    if(!r.ok||t.trim()!=='ok')say('Não foi possível enviar agora. Tente de novo em instantes ou chame no Instagram @igoquaresma.seg.',1);
     else{f.reset();say('Recebido! Entraremos em contato em até 1 dia útil.')}
   }catch(err){
     if(!navigator.onLine)say('Você está sem conexão. Seu texto continua aqui: tente de novo quando voltar.',1);
